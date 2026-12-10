@@ -76,7 +76,9 @@ export default function ComparePage() {
               </colgroup>
               <thead>
                 <tr>
-                  <td />
+                  <th scope="col">
+                    <span className="sr-only">Critère</span>
+                  </th>
                   {COMPETITORS.map((comp) => (
                     <th scope="col" key={comp.key} className={comp.key === "unboared" ? "is-us" : undefined}>
                       {comp.name}
@@ -98,7 +100,9 @@ export default function ComparePage() {
                               {mark.sign}
                             </span>
                           )}
-                          {mark.label && <span className="sr-only">{mark.label} : </span>}
+                          {mark.label && !/^(Oui|Non)\b/.test(cell.text) && (
+                            <span className="sr-only">{mark.label} : </span>
+                          )}
                           {cell.text}
                         </td>
                       );
@@ -110,12 +114,18 @@ export default function ComparePage() {
           </div>
           <p className="vs-note" data-reveal>
             {c.tableNote} Sources :{" "}
-            {COMPETITORS.filter((comp) => comp.key !== "unboared").map((comp, i, list) => (
+            {COMPETITORS.filter((comp) => comp.sources.length > 0).map((comp, i, list) => (
               <span key={comp.key}>
-                <a href={comp.url} target="_blank" rel="nofollow noopener noreferrer">
-                  {comp.name}
-                </a>
-                {i < list.length - 1 ? ", " : "."}
+                {comp.name} (
+                {comp.sources.map((url, j) => (
+                  <span key={url}>
+                    <a href={url} target="_blank" rel="nofollow noopener noreferrer">
+                      {url.replace(/^https:\/\//, "").replace(/\/$/, "")}
+                    </a>
+                    {j < comp.sources.length - 1 ? ", " : ""}
+                  </span>
+                ))}
+                ){i < list.length - 1 ? " ; " : "."}
               </span>
             ))}
           </p>

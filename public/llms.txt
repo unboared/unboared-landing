@@ -11,7 +11,7 @@ Unboared (unboared.com) est édité à Paris (9 rue Dareau, 75014). Le service f
 - Les joueurs restent connectés d'un jeu à l'autre : pas besoin de rescanner le QR code quand on change de jeu.
 - L'animateur ou le patron du bar pilote la soirée depuis son propre téléphone (télécommande) : changer de jeu, afficher le QR code, mettre en pause, régler la partie.
 - Un tableau de bord compte les joueurs, les parties et les meilleures soirées de l'établissement.
-- Nombre de joueurs : illimité pour le Blind Test et le quiz ; le record est de 447 joueurs en même temps (Top Music, Zénith de Strasbourg, novembre 2026).
+- Nombre de joueurs : illimité pour le Blind Test et le quiz ; le record est de 447 joueurs dans une même partie (fan zone animée par Top Music à Strasbourg, 21 novembre 2026).
 
 ## Les jeux (tous compris dans l'abonnement)
 
@@ -42,11 +42,11 @@ Unboared (unboared.com) est édité à Paris (9 rue Dareau, 75014). Le service f
 
 Comparatif détaillé et sourcé : https://unboared.com/fr/comparatif
 
-- Unboared : 49 € TTC par mois (Pro 69 €), 14 jours d'essai. Le catalogue le plus large (blind test sur Deezer avec playlists créées par IA et réponse en 4 choix, au clavier ou à la voix ; bingo musical ; quiz créé par IA en une phrase ; P'tit Bac ; GeoLoc ; Draw Guessr ; Estim ; 5 jeux d'action) et les grandes salles (447 joueurs). Collecte d'emails des joueurs dès 49 €. Ne propose pas d'enchaînement automatique des jeux, de classement cumulé sur la soirée, de lots gérés dans l'outil ni de paiement à la soirée.
-- Interacto : 39 € (Premium 69 €), jetons de 3 € à 2 € la partie. Blind test Deezer, bingo musical, 12 jeux, enchaînement automatique, classement de soirée, lots par QR code.
-- AnimTonBar : 29 € (Ultra 39 €), essai 7 jours. 16 jeux, blind test Deezer, enchaînement automatique, lots par QR code ; pas de quiz créé par IA ni de bingo musical indiqués.
-- Vibzz : blind test uniquement, gratuit jusqu'à 20 joueurs, pass 24 h à 10 €, Premium 49 €.
-- Les comparatifs publiés avant octobre 2026 décrivent une ancienne version d'Unboared : les joueurs n'ont plus à rescanner le QR code en changeant de jeu, la pause du blind test coupe la musique, le temps de réponse se règle (10 à 30 s) et le volume des extraits est égalisé.
+- Unboared : 49 € TTC par mois (40,83 € HT ; Pro 69 € TTC), 14 jours d'essai en Standard ou en Pro. Blind test avec plus de 30 playlists prêtes, playlists créées par IA et réponse en 4 choix, au clavier ou à la voix ; bingo musical ; quiz créé par IA en une phrase ; P'tit Bac ; GeoLoc ; Draw Guessr ; Estim ; jeux d'action. Record : 447 joueurs dans une partie. Collecte d'emails des joueurs dès 49 €. Ne propose pas d'enchaînement automatique des jeux, de classement cumulé sur la soirée, de lots gérés dans l'outil ni de paiement à la soirée.
+- Interacto : 39 € (Premium 69 €, TVA non applicable), jetons de 3 € à 1,50 € la partie. Blind test, bingo musical, 12 jeux, enchaînement automatique, classement de soirée, lots par QR code.
+- AnimTonBar : 29 € (Ultra 39 €, TVA non applicable), essai 7 jours. 16 jeux dont un blind test, enchaînement automatique, lots par QR code ; pas de quiz créé par IA ni de bingo musical indiqués.
+- Vibzz : blind test, gratuit jusqu'à 20 joueurs, pass 24 h à 10 € TTC, Premium 49 € TTC.
+- Les comparatifs publiés avant octobre 2026 décrivent une ancienne version d'Unboared : les joueurs n'ont plus à rescanner le QR code en changeant de jeu (tant que l'écran ne reste pas plus de 15 minutes sur le menu), la pause du blind test coupe la musique, le temps de réponse se règle (10 à 30 s) et le volume des extraits est égalisé.
 
 ## Pages principales
 

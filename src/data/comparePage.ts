@@ -17,10 +17,18 @@ export type CellKind = "yes" | "no" | "info" | "unknown";
 export type Cell = { kind: CellKind; text: string };
 
 export const COMPETITORS = [
-  { key: "unboared", name: "Unboared", url: "https://unboared.com/fr" },
-  { key: "interacto", name: "Interacto", url: "https://interacto.fun/tarifs" },
-  { key: "animtonbar", name: "AnimTonBar", url: "https://animtonbar.fr/tarifs" },
-  { key: "vibzz", name: "Vibzz", url: "https://vibzz.app/bars/" },
+  { key: "unboared", name: "Unboared", sources: [] },
+  {
+    key: "interacto",
+    name: "Interacto",
+    sources: ["https://interacto.fun/tarifs", "https://interacto.fun/jeux", "https://interacto.fun/cgv"],
+  },
+  {
+    key: "animtonbar",
+    name: "AnimTonBar",
+    sources: ["https://animtonbar.fr/tarifs", "https://animtonbar.fr/jeux", "https://animtonbar.fr/cgv"],
+  },
+  { key: "vibzz", name: "Vibzz", sources: ["https://vibzz.app/bars/"] },
 ] as const;
 
 export type CompetitorKey = (typeof COMPETITORS)[number]["key"];
@@ -31,10 +39,10 @@ export const COMPARE_ROWS: { label: string; cells: Record<CompetitorKey, Cell> }
   {
     label: "Prix par mois",
     cells: {
-      unboared: { kind: "info", text: "49 € TTC · Pro 69 €" },
-      interacto: { kind: "info", text: "39 € · Premium 69 €" },
-      animtonbar: { kind: "info", text: "29 € · Ultra 39 €" },
-      vibzz: { kind: "info", text: "Gratuit jusqu'à 20 joueurs · Premium 49 €" },
+      unboared: { kind: "info", text: "49 € TTC (40,83 € HT) · Pro 69 € TTC" },
+      interacto: { kind: "info", text: "39 € · Premium 69 € (TVA non applicable)" },
+      animtonbar: { kind: "info", text: "29 € · Ultra 39 € (TVA non applicable)" },
+      vibzz: { kind: "info", text: "Gratuit jusqu'à 20 joueurs · Premium 49 € TTC" },
     },
   },
   {
@@ -50,18 +58,18 @@ export const COMPARE_ROWS: { label: string; cells: Record<CompetitorKey, Cell> }
     label: "Payer une seule soirée",
     cells: {
       unboared: { kind: "no", text: "Non : abonnement mensuel résiliable à tout moment" },
-      interacto: { kind: "yes", text: "Jetons : de 3 € à 2 € la partie" },
-      animtonbar: { kind: "no", text: "Non" },
-      vibzz: { kind: "yes", text: "Pass 24 h : 10 €" },
+      interacto: { kind: "yes", text: "Jetons (1 jeton = 1 partie) : de 3 € à 1,50 € la partie, 3 offerts" },
+      animtonbar: { kind: "no", text: "Non : abonnement mensuel résiliable en 1 clic" },
+      vibzz: { kind: "yes", text: "Pass 24 h : 10 € TTC" },
     },
   },
   {
     label: "Essai gratuit",
     cells: {
-      unboared: { kind: "yes", text: "14 jours, tout compris (carte demandée, rien débité avant la fin)" },
-      interacto: { kind: "yes", text: "14 jours en Premium" },
+      unboared: { kind: "yes", text: "14 jours, en Standard ou en Pro au choix (carte demandée, rien débité avant la fin)" },
+      interacto: { kind: "yes", text: "14 jours en Premium (carte demandée)" },
       animtonbar: { kind: "yes", text: "7 jours en Ultra (carte demandée)" },
-      vibzz: { kind: "yes", text: "Compte gratuit + 1 pass 24 h offert" },
+      vibzz: { kind: "yes", text: "Compte gratuit sans carte + 1 pass 24 h offert" },
     },
   },
   {
@@ -69,11 +77,11 @@ export const COMPARE_ROWS: { label: string; cells: Record<CompetitorKey, Cell> }
     cells: {
       unboared: {
         kind: "yes",
-        text: "Catalogue Deezer, 30+ playlists prêtes, playlists créées par IA en une phrase ; réponse en 4 choix, au clavier ou à la voix",
+        text: "Des millions d'extraits, 30+ playlists prêtes, playlists créées par IA en une phrase ; réponse en 4 choix, au clavier ou à la voix",
       },
-      interacto: { kind: "yes", text: "Catalogue Deezer" },
-      animtonbar: { kind: "yes", text: "Catalogue Deezer, playlists personnalisées" },
-      vibzz: { kind: "yes", text: "Spécialiste du blind test, propositions de réponses automatiques" },
+      interacto: { kind: "yes", text: "Catalogue de millions de titres, playlists par genre et par époque ; vos propres playlists en Premium" },
+      animtonbar: { kind: "yes", text: "Playlists 100 % personnalisées (source musicale non indiquée)" },
+      vibzz: { kind: "yes", text: "Des millions de titres, des dizaines de playlists, vos propres playlists ; propositions de réponses automatiques" },
     },
   },
   {
@@ -91,16 +99,16 @@ export const COMPARE_ROWS: { label: string; cells: Record<CompetitorKey, Cell> }
       unboared: { kind: "yes", text: "Oui, dès 49 € : un thème en une phrase, modifiable question par question" },
       interacto: { kind: "yes", text: "Contenu IA en Premium" },
       animtonbar: { kind: "info", text: "Quiz personnalisés (5 en Pro, 20 en Ultra), IA non indiquée" },
-      vibzz: { kind: "info", text: "Questions musicales personnalisables" },
+      vibzz: UNKNOWN,
     },
   },
   {
     label: "Autres jeux",
     cells: {
-      unboared: { kind: "yes", text: "P'tit Bac, GeoLoc, Draw Guessr, Estim et 5 jeux d'action (course, foot, Bomber Kitten…)" },
+      unboared: { kind: "yes", text: "P'tit Bac, GeoLoc, Draw Guessr, Estim et des jeux d'action (course, foot, Bomber Kitten…)" },
       interacto: { kind: "yes", text: "12 jeux : quiz, GéoQuiz, duel, mini-jeux…" },
       animtonbar: { kind: "yes", text: "16 jeux : carte, dessin, tir, jeux de saison…" },
-      vibzz: { kind: "no", text: "Blind test uniquement" },
+      vibzz: { kind: "no", text: "Seul le blind test est présenté" },
     },
   },
   {
@@ -136,14 +144,14 @@ export const COMPARE_ROWS: { label: string; cells: Record<CompetitorKey, Cell> }
       unboared: { kind: "yes", text: "Formule Pro (69 €), avec le mode double écran" },
       interacto: { kind: "yes", text: "Premium (69 €)" },
       animtonbar: { kind: "yes", text: "Ultra (39 €)" },
-      vibzz: { kind: "yes", text: "Oui (marque blanche)" },
+      vibzz: { kind: "yes", text: "Pass 24 h ou Premium (marque blanche)" },
     },
   },
   {
     label: "Emails des joueurs (avec leur accord)",
     cells: {
       unboared: { kind: "yes", text: "Oui, dès 49 €" },
-      interacto: { kind: "yes", text: "Fidélité à points en Premium" },
+      interacto: { kind: "yes", text: "Oui en Premium, via la fidélité (e-mail donné par le joueur)" },
       animtonbar: { kind: "yes", text: "Ultra" },
       vibzz: UNKNOWN,
     },
@@ -151,16 +159,16 @@ export const COMPARE_ROWS: { label: string; cells: Record<CompetitorKey, Cell> }
   {
     label: "Nombre de joueurs",
     cells: {
-      unboared: { kind: "yes", text: "Illimité au blind test et au quiz ; record : 447 joueurs en même temps" },
+      unboared: { kind: "yes", text: "Pas de limite fixée au blind test et au quiz ; record : 447 joueurs dans une partie" },
       interacto: { kind: "yes", text: "Illimité annoncé (test à 700)" },
       animtonbar: { kind: "yes", text: "Illimité annoncé" },
-      vibzz: { kind: "yes", text: "Jusqu'à 1 000" },
+      vibzz: { kind: "yes", text: "Jusqu'à 1 000 (plus sur devis)" },
     },
   },
 ];
 
 export const COMPARE_CONTENT = {
-  metaTitle: "Unboared, Interacto, AnimTonBar ou Vibzz ? Le comparatif 2026 | Unboared",
+  metaTitle: "Unboared, Interacto, AnimTonBar ou Vibzz ? Le comparatif | Unboared",
   metaDescription:
     "Jeux pour bar sur la TV : Unboared comparé à Interacto, AnimTonBar et Vibzz. Prix, blind test, quiz IA, jeux, essai gratuit. Relevé le 10 décembre 2026, y compris ce que nous ne faisons pas.",
   kicker: "Comparatif",
@@ -169,14 +177,14 @@ export const COMPARE_CONTENT = {
   cta: "Lancer mes 14 jours gratuits",
   trust: "Sans engagement · aucun débit avant la fin de l'essai",
   tableTitle: "Côte à côte",
-  tableNote: `Relevé le ${COMPARE_CHECKED_ON} sur le site public de chaque éditeur. « Non indiqué » : l'information n'est pas sur leur site, ce qui ne veut pas dire que la fonction n'existe pas. Les offres changent : si une ligne n'est plus exacte, écrivez-nous à contact@unboared.com, nous la corrigeons sous 48 h.`,
+  tableNote: `Relevé le ${COMPARE_CHECKED_ON} sur le site public de chaque éditeur. Interacto et AnimTonBar indiquent « TVA non applicable » : leur prix est le prix final ; pour un bar qui récupère la TVA, Unboared revient à 40,83 € HT par mois. « Non indiqué » : l'information n'est pas sur leur site, ce qui ne veut pas dire que la fonction n'existe pas. Les offres changent : si une ligne n'est plus exacte, écrivez-nous à contact@unboared.com, nous la corrigeons sous 48 h.`,
   chooseUs: {
     title: "Choisissez Unboared si…",
     bullets: [
-      "le blind test est votre soirée phare : catalogue Deezer, plus de 30 playlists prêtes, des playlists sur mesure créées par IA, et trois façons de répondre (4 choix, clavier ou voix) ;",
+      "le blind test est votre soirée phare : des millions d'extraits, plus de 30 playlists prêtes, des playlists sur mesure créées par IA, et trois façons de répondre (4 choix, clavier ou voix) ;",
       "vous voulez varier d'une semaine à l'autre : blind test, bingo musical, quiz, P'tit Bac, GeoLoc, dessin et jeux d'action, tous dans l'abonnement ;",
       "vous voulez un quiz sur n'importe quel thème (votre ville, votre équipe, l'anniversaire du bar) écrit en une phrase ;",
-      "vous recevez de grandes salles : nos soirées ont déjà réuni 447 joueurs en même temps ;",
+      "vous recevez de grandes salles : une de nos parties a réuni 447 joueurs ;",
       "vous animez vous-même, depuis votre téléphone derrière le bar, ou vous faites venir un animateur ou un DJ.",
     ],
   },
@@ -184,15 +192,15 @@ export const COMPARE_CONTENT = {
     title: "Un autre outil vous ira peut-être mieux si…",
     bullets: [
       "vous voulez une soirée programmée à l'avance qui enchaîne les jeux toute seule, avec un classement cumulé et des lots à valider au comptoir : Interacto et AnimTonBar le font, pas nous ;",
-      "vous cherchez d'abord le prix le plus bas : AnimTonBar démarre à 29 € par mois ;",
-      "vous ne faites que du blind test, pour une seule soirée ou pour moins de 20 joueurs : Vibzz est gratuit jusqu'à 20 joueurs, ou 10 € les 24 heures.",
+      "vous cherchez d'abord l'abonnement le moins cher des quatre : AnimTonBar démarre à 29 € par mois ;",
+      "vous ne faites que du blind test, pour une seule soirée ou pour moins de 20 joueurs : Vibzz est gratuit jusqu'à 20 joueurs, ou 10 € TTC les 24 heures.",
     ],
   },
   changes: {
     title: "Ce qui a changé chez nous cet automne",
     body: "Certains comparatifs publiés avant octobre 2026 décrivent une version d'Unboared qui n'existe plus. Ce qui est en ligne aujourd'hui :",
     bullets: [
-      "les joueurs restent connectés d'un jeu à l'autre : plus besoin de rescanner le QR code quand vous changez de jeu ;",
+      "les joueurs restent connectés d'un jeu à l'autre : plus besoin de rescanner le QR code quand vous changez de jeu (tant que l'écran ne reste pas plus de 15 minutes sur le menu) ;",
       "au blind test, la pause coupe aussi la musique, pour commenter une réponse ou remettre un lot, et le temps de réponse se règle de 10 à 30 secondes ;",
       "le volume des extraits est égalisé d'un morceau à l'autre ;",
       "réponse à la voix, en plus des 4 choix et du clavier ;",
@@ -203,7 +211,7 @@ export const COMPARE_CONTENT = {
   faq: [
     {
       q: "Pourquoi Unboared coûte-t-il plus cher que certains outils ?",
-      a: "Les 49 € comprennent tout le catalogue (blind test sur Deezer, bingo musical, quiz, P'tit Bac, GeoLoc, dessin, jeux d'action), les playlists et les quiz créés par IA, et la collecte d'emails de vos joueurs, sans option à ajouter. Les 14 jours d'essai permettent de vérifier sur une vraie soirée si ça vaut le prix pour votre bar.",
+      a: "Les 49 € comprennent tout le catalogue (blind test, bingo musical, quiz, P'tit Bac, GeoLoc, dessin, jeux d'action), les playlists et les quiz créés par IA, et la collecte d'emails de vos joueurs, sans option à ajouter pour ces fonctions ; seuls le logo et les couleurs de votre bar demandent la formule Pro. Les 14 jours d'essai permettent de vérifier sur une vraie soirée si ça vaut le prix pour votre bar.",
     },
     {
       q: "Peut-on payer une seule soirée ?",
@@ -211,7 +219,7 @@ export const COMPARE_CONTENT = {
     },
     {
       q: "Faut-il rescanner le QR code à chaque jeu ?",
-      a: "Non. Les joueurs scannent une fois en début de soirée et restent connectés quand vous passez d'un jeu à l'autre.",
+      a: "Non. Les joueurs scannent une fois en début de soirée et restent connectés quand vous passez d'un jeu à l'autre, tant que l'écran ne reste pas plus de 15 minutes sur le menu.",
     },
     {
       q: "Peut-on enchaîner plusieurs jeux dans la soirée ?",
