@@ -28,13 +28,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     }))
   );
-  // Comparatif : en français seulement (les outils comparés sont français).
-  const compare = {
-    url: `${baseUrl}/fr/comparatif`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  };
   return [...pages.flatMap((page) =>
     locales.map((locale) => ({
       url: `${baseUrl}/${locale}${page.path}`,
@@ -47,5 +40,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ),
       },
     }))
-  ), ...intent, compare];
+  ), ...intent];
 }

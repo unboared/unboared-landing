@@ -264,6 +264,10 @@
     "a5": "Yes, cancel anytime from your account. No notice period, no fees.",
     "q6": "What kind of venue does it work for?",
     "a6": "Bars, breweries, bowling alleys, campsites, casinos, event venues… and even airports.",
+    "q7": "Do players have to rescan the QR code every time the game changes?",
+    "a7": "No. Players scan once at the start of the night and stay connected when you switch from one game to the next, as long as the screen doesn't sit on the menu for more than 15 minutes.",
+    "q8": "What changed in 2026?",
+    "a8": "No more rescanning the QR code between games. In the music quiz, pause now stops the music too, answer time can be set from 10 to 30 seconds, and the volume is evened out from one track to the next. Plus music bingo, and the Pro plan with your logo and dual screen.",
     "moreLead": "Want to go further? Everything is explained in detail in our guide.",
     "moreCta": "Learn more"
   },

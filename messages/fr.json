@@ -264,6 +264,10 @@
     "a5": "Oui, résiliable à tout moment depuis votre espace. Sans préavis, sans frais.",
     "q6": "Ça marche pour quel type d'établissement ?",
     "a6": "Bars, brasseries, bowlings, campings, casinos, salles d'événements… et même des aéroports.",
+    "q7": "Faut-il rescanner le QR code à chaque changement de jeu ?",
+    "a7": "Non. Les joueurs scannent une fois en début de soirée et restent connectés quand vous passez d'un jeu à l'autre, tant que l'écran ne reste pas plus de 15 minutes sur le menu.",
+    "q8": "Qu'est-ce qui a changé en 2026 ?",
+    "a8": "Plus besoin de rescanner le QR code entre deux jeux. Au blind test, la pause arrête aussi la musique, le temps de réponse se règle de 10 à 30 secondes, le volume est égalisé d'un extrait à l'autre et on peut répondre à la voix. Et de nouveaux jeux et fonctions : le bingo musical, le quiz créé par IA en une phrase, la formule Pro avec votre logo et le double écran.",
     "moreLead": "Besoin d'aller plus loin ? Tout est expliqué en détail dans notre guide.",
     "moreCta": "En savoir plus"
   },

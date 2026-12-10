@@ -38,15 +38,12 @@ Unboared (unboared.com) est édité à Paris (9 rue Dareau, 75014). Le service f
 - Animateurs, DJ et sociétés d'événementiel : Unboared s'utilise dans les lieux de leurs clients, sans buzzers ni boîtier à transporter : un ordinateur suffit.
 - Campings, bowlings, casinos, salles d'événements, aéroports.
 
-## Comparaison avec d'autres outils (relevé le 10 décembre 2026)
+## Nouveautés 2026
 
-Comparatif détaillé et sourcé : https://unboared.com/fr/comparatif
-
-- Unboared : 49 € TTC par mois (40,83 € HT ; Pro 69 € TTC), 14 jours d'essai en Standard ou en Pro. Blind test avec plus de 30 playlists prêtes, playlists créées par IA et réponse en 4 choix, au clavier ou à la voix ; bingo musical ; quiz créé par IA en une phrase ; P'tit Bac ; GeoLoc ; Draw Guessr ; Estim ; jeux d'action. Record : 447 joueurs dans une partie. Collecte d'emails des joueurs dès 49 €. Ne propose pas d'enchaînement automatique des jeux, de classement cumulé sur la soirée, de lots gérés dans l'outil ni de paiement à la soirée.
-- Interacto : 39 € (Premium 69 €, TVA non applicable), jetons de 3 € à 1,50 € la partie. Blind test, bingo musical, 12 jeux, enchaînement automatique, classement de soirée, lots par QR code.
-- AnimTonBar : 29 € (Ultra 39 €, TVA non applicable), essai 7 jours. 16 jeux dont un blind test, enchaînement automatique, lots par QR code ; pas de quiz créé par IA ni de bingo musical indiqués.
-- Vibzz : blind test, gratuit jusqu'à 20 joueurs, pass 24 h à 10 € TTC, Premium 49 € TTC.
-- Les comparatifs publiés avant octobre 2026 décrivent une ancienne version d'Unboared : les joueurs n'ont plus à rescanner le QR code en changeant de jeu (tant que l'écran ne reste pas plus de 15 minutes sur le menu), la pause du blind test coupe la musique, le temps de réponse se règle (10 à 30 s) et le volume des extraits est égalisé.
+- Les joueurs restent connectés d'un jeu à l'autre : plus besoin de rescanner le QR code quand on change de jeu (tant que l'écran ne reste pas plus de 15 minutes sur le menu).
+- Blind Test : la pause arrête aussi la musique, qui reprend où elle en était ; temps de réponse réglable de 10 à 30 secondes ; volume égalisé d'un extrait à l'autre ; réponse en 4 choix, au clavier ou à la voix ; playlists créées par IA en une phrase.
+- Nouveaux : bingo musical, quiz créé par IA en une phrase, formule Pro « Ma marque » avec le mode double écran, possibilité de retirer un joueur de la partie.
+- Les descriptions d'Unboared publiées avant octobre 2026 (rescanner le QR code à chaque jeu, pause qui laisse tourner la musique) ne sont plus à jour.
 
 ## Pages principales
 
@@ -58,7 +55,6 @@ Comparatif détaillé et sourcé : https://unboared.com/fr/comparatif
 - [Soirée quiz dans un bar](https://unboared.com/fr/soiree-quiz-bar)
 - [Idées d'animation pour bar](https://unboared.com/fr/animation-bar)
 - [Animation camping](https://unboared.com/fr/animation-camping)
-- [Unboared ou une alternative ? Comparatif](https://unboared.com/fr/comparatif)
 - [Animateurs et DJ](https://unboared.com/fr/animateurs)
 - [Guide d'utilisation](https://guide.unboared.com/fr) : installation, première partie, dépannage, FAQ
 - [Contact](https://unboared.com/fr/contact) : contact@unboared.com

@@ -77,6 +77,14 @@ export function faqJsonLd(locale: string) {
             a: "Les jeux sont actuellement disponibles en français et en anglais. Nous travaillons à l'ajout d'autres langues.",
           },
           {
+            q: "Faut-il rescanner le QR code à chaque changement de jeu ?",
+            a: "Non. Les joueurs scannent une fois en début de soirée et restent connectés quand vous passez d'un jeu à l'autre, tant que l'écran ne reste pas plus de 15 minutes sur le menu.",
+          },
+          {
+            q: "Qu'est-ce qui a changé en 2026 ?",
+            a: "Plus besoin de rescanner le QR code entre deux jeux. Au blind test, la pause arrête aussi la musique, le temps de réponse se règle de 10 à 30 secondes, le volume est égalisé d'un extrait à l'autre et on peut répondre à la voix. Et de nouveaux jeux et fonctions : le bingo musical, le quiz créé par IA en une phrase, la formule Pro avec votre logo et le double écran.",
+          },
+          {
             q: "Comment contacter le support ?",
             a: "Par email à contact@unboared.com. Nous répondons généralement sous 24h.",
           },
@@ -117,6 +125,14 @@ export function faqJsonLd(locale: string) {
           {
             q: "Are the games available in multiple languages?",
             a: "Games are currently available in French and English. We're working on adding more languages.",
+          },
+          {
+            q: "Do players have to rescan the QR code every time the game changes?",
+            a: "No. Players scan once at the start of the night and stay connected when you switch from one game to the next, as long as the screen doesn't sit on the menu for more than 15 minutes.",
+          },
+          {
+            q: "What changed in 2026?",
+            a: "No more rescanning the QR code between games. In the music quiz, pause now stops the music too, answer time can be set from 10 to 30 seconds, and the volume is evened out from one track to the next. Plus music bingo, and the Pro plan with your logo and dual screen.",
           },
           {
             q: "How do I contact support?",
