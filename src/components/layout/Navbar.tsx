@@ -56,7 +56,13 @@ export default function Navbar() {
     // Les pages d'intention n'ont pas la même adresse dans les deux langues
     // (/fr/blind-test-bar ↔ /en/music-quiz-pub) : garder le chemin mènerait à une 404.
     const intentKey = intentKeyFromSlug(locale, pathname.replace(/^\//, ""));
-    router.replace(intentKey ? `/${INTENT_SLUGS[intentKey][newLocale]}` : pathname, { locale: newLocale });
+    // Le comparatif n'existe qu'en français : en anglais, on renvoie à l'accueil.
+    const target = intentKey
+      ? `/${INTENT_SLUGS[intentKey][newLocale]}`
+      : pathname === "/comparatif" && newLocale === "en"
+        ? "/"
+        : pathname;
+    router.replace(target, { locale: newLocale });
   };
 
   const renderLink = (link: (typeof navLinks)[number], onClick?: () => void) =>

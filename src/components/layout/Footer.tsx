@@ -67,6 +67,11 @@ export default async function Footer() {
                   </Link>
                 </li>
               ))}
+              {locale === "fr" && (
+                <li>
+                  <Link href="/comparatif">Unboared ou une alternative ?</Link>
+                </li>
+              )}
             </ul>
           </nav>
 
