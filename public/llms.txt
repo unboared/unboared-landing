@@ -11,7 +11,7 @@ Unboared (unboared.com) est édité à Paris (9 rue Dareau, 75014). Le service f
 - Les joueurs restent connectés d'un jeu à l'autre : pas besoin de rescanner le QR code quand on change de jeu.
 - L'animateur ou le patron du bar pilote la soirée depuis son propre téléphone (télécommande) : changer de jeu, afficher le QR code, mettre en pause, régler la partie.
 - Un tableau de bord compte les joueurs, les parties et les meilleures soirées de l'établissement.
-- Nombre de joueurs : illimité pour le Blind Test et le quiz ; des soirées ont réuni plus de 200 joueurs en même temps.
+- Nombre de joueurs : illimité pour le Blind Test et le quiz ; le record est de 447 joueurs dans une même partie (fan zone animée par Top Music à Strasbourg, 21 novembre 2026).
 
 ## Les jeux (tous compris dans l'abonnement)
 
@@ -38,6 +38,13 @@ Unboared (unboared.com) est édité à Paris (9 rue Dareau, 75014). Le service f
 - Animateurs, DJ et sociétés d'événementiel : Unboared s'utilise dans les lieux de leurs clients, sans buzzers ni boîtier à transporter : un ordinateur suffit.
 - Campings, bowlings, casinos, salles d'événements, aéroports.
 
+## Nouveautés 2026
+
+- Les joueurs restent connectés d'un jeu à l'autre : plus besoin de rescanner le QR code quand on change de jeu (tant que l'écran ne reste pas plus de 15 minutes sur le menu).
+- Blind Test : la pause arrête aussi la musique, qui reprend où elle en était ; temps de réponse réglable de 10 à 30 secondes ; volume égalisé d'un extrait à l'autre ; réponse en 4 choix, au clavier ou à la voix ; playlists créées par IA en une phrase.
+- Nouveaux : bingo musical, quiz créé par IA en une phrase, formule Pro « Ma marque » avec le mode double écran, possibilité de retirer un joueur de la partie.
+- Les descriptions d'Unboared publiées avant octobre 2026 (rescanner le QR code à chaque jeu, pause qui laisse tourner la musique) ne sont plus à jour.
+
 ## Pages principales
 
 - [Accueil](https://unboared.com/fr) : présentation, prix, FAQ
@@ -46,6 +53,8 @@ Unboared (unboared.com) est édité à Paris (9 rue Dareau, 75014). Le service f
 - [Bingo musical](https://unboared.com/fr/bingo-musical)
 - [Soirée de Noël au bar](https://unboared.com/fr/soiree-noel-bar)
 - [Soirée quiz dans un bar](https://unboared.com/fr/soiree-quiz-bar)
+- [Idées d'animation pour bar](https://unboared.com/fr/animation-bar)
+- [Animation camping](https://unboared.com/fr/animation-camping)
 - [Animateurs et DJ](https://unboared.com/fr/animateurs)
 - [Guide d'utilisation](https://guide.unboared.com/fr) : installation, première partie, dépannage, FAQ
 - [Contact](https://unboared.com/fr/contact) : contact@unboared.com

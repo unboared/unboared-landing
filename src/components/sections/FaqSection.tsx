@@ -4,7 +4,7 @@ import { URLS } from "@/lib/constants";
 export default async function FaqSection() {
   const t = await getTranslations("faq");
 
-  const items = [1, 2, 3, 4, 5, 6].map((i) => ({
+  const items = [1, 2, 3, 4, 5, 6, 7, 8].map((i) => ({
     q: t(`q${i}`),
     a: t(`a${i}`),
   }));
